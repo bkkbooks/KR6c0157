@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6c0157/v1
 canonical_location: https://kanripo.org/bkk/KR6c0157/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 般若心經要論
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0157_000.yaml, hash: 'sha256:287547f1cd80cdce25f0b6c5c248b85e78ebb43d1f0fdf6bb746c21d5a6fd3f5'}
-  - {seq: 1, filename: KR6c0157_001.yaml, hash: 'sha256:3c7cecd81069f48ef37ae73797c4c7c3f4cbbd7d876e53f46d7d8fc277809754'}
+  - {seq: 1, filename: KR6c0157_001.yaml, hash: 'sha256:d71f24a1a5336f52a7321ddf5573436b3bea69c8fd86ff92510cfff3d0d0efb7'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6c0157_000.markers.yaml, hash: 'sha256:345b1b82140c03404b9acd8fa7483c9f4e55412153fd2d635729a238cda1c972'}
-  - {seq: 1, role: markers, filename: assets/KR6c0157_001.markers.yaml, hash: 'sha256:b15182fec3d9f8b290e5e06b0d6dbfbf0da4507cadf549e39c88f22f7297b9a7'}
+  - {seq: 1, role: markers, filename: assets/KR6c0157_001.markers.yaml, hash: 'sha256:d8bc190e03a8488ba50f7e6d07937fe65046ef08fcf50ca292d4720615cb0b8b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 般若波羅蜜多心經要論
   type: juan
   level: 1
-hash: sha256:d14ba1492e3c77c836849be54d8f2530fac51466447c1af84c97acb2c359ee32
+hash: sha256:33bc2a101b1ba5292e2186527087027f965e57a39ba2321973de6be9a144d50c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
